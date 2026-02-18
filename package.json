@@ -3,13 +3,14 @@
   "version": "1.0.0",
   "description": "a dataset of the world’s most promising startups",
   "main": "server.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
   "author": "Aniket Thorat",
   "license": "ISC",
   "dependencies": {
+    "cors": "^2.8.6",
     "express": "^5.2.1"
   }
 }
